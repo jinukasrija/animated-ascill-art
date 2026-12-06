@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Motion Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ASCII MOTION STUDIO</h1>
+        <p>Transform your images into living art.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="upload-box">
+            <h2>Upload Your Image</h2>
+            <input type="file" id="imageUpload" accept="image/*">
+            <button id="uploadBtn">Choose Image</button>
+            <p>Supported formats: JPG, PNG, WEBP</p>
+        </section>
+
+        <section class="preview-box">
+            <h2>Animated ASCII Preview</h2>
+            <canvas id="asciiCanvas"></canvas>
+        </section>
+
+        <section class="controls">
+            <h2>Customize Your Art</h2>
+
+            <label>ASCII Resolution</label>
+            <input type="range" id="resolution" min="40" max="180" value="100">
+
+            <label>Animation Speed</label>
+            <input type="range" id="speed" min="1" max="10" value="5">
+
+            <label>Text Color</label>
+            <input type="color" id="textColor" value="#00ff99">
+
+            <label>Background Color</label>
+            <input type="color" id="bgColor" value="#050505">
+
+            <label>Animation Effect</label>
+            <select id="effect">
+    <option value="wave">Wave</option>
+    <option value="glitch">Glitch</option>
+    <option value="ripple">Ripple</option>
+    <option value="normal">Normal</option>
+    <option value="3d">3D Depth</option>
+    <option value="neon">Neon Glow</option>
+    <option value="rotate3d">3D Rotation</option>
+    <option value="rotate3d">3D Rotation</option>
+<option value="particle">Particle Explosion</option>
+<option value="audio">Sound Reactive</option>
+</select>
+            </select>
+
+           
+            <button id="downloadBtn">Download ASCII TXT</button>
+
+<button id="downloadGifBtn">Download Animated GIF</button>
+        </section>
+
+        <button id="startAudioBtn">Start Music Reaction</button>
+<button id="stopAudioBtn">Stop Music Reaction</button>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gif.js@0.2.0/dist/gif.js"></script>
+<script src="/static/script.js"></script>
+</body>
+</html>
